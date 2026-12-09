@@ -291,3 +291,20 @@ Beberapa isi sengaja dibiarkan sebagai placeholder karena memerlukan data asli:
 ---
 
 © CV. Semesta Teknologi Utama
+
+---
+
+## Penjaga proses di hosting (`deploy/stu-runner.sh`)
+
+Di hosting, aplikasi berjalan sebagai proses Node.js di `127.0.0.1:3000`, dan
+`public_html/.htaccess` meneruskan semua permintaan ke sana. Proses itu dijaga
+oleh `~/stu-runner.sh` yang dipanggil cron tiap 6 menit; salinannya ada di
+`deploy/stu-runner.sh`.
+
+Penjaga memeriksa dua hal: PID di `~/stuweb.pid` benar-benar proses `next` dari
+folder `~/stuweb-src`, **dan** port 3000 benar-benar menjawab HTTP. Pemeriksaan
+lama hanya memakai `kill -0 PID`, yang tetap berhasil bila nomor PID proses yang
+sudah mati dipakai ulang proses lain. Akibatnya situs mati berhari-hari tanpa
+dinyalakan ulang (Desember 2026).
+
+Hasil pemeriksaan terakhir ditulis ke `~/stuweb-status.txt`.
