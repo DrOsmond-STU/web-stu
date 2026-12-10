@@ -308,3 +308,12 @@ sudah mati dipakai ulang proses lain. Akibatnya situs mati berhari-hari tanpa
 dinyalakan ulang (Desember 2026).
 
 Hasil pemeriksaan terakhir ditulis ke `~/stuweb-status.txt`.
+
+### Gerbang PHP (`deploy/stu-gateway.php`, `deploy/public_html.htaccess`)
+
+Sejak Desember 2026 hosting menolak proxy `mod_rewrite [P]` dengan 403, sehingga
+`.htaccess` lama (yang meneruskan langsung ke `127.0.0.1:3000`) membuat seluruh
+situs tampil "403 Forbidden" walau aplikasi Node sehat. Kini `public_html/.htaccess`
+mengarahkan semua permintaan ke `public_html/stu-gateway.php`, yang meneruskannya
+ke Node dan mengalirkan responsnya (header navigasi Next.js, cookie, dan unggahan
+CMS ikut diteruskan). Salinan kedua berkas ada di folder `deploy/`.

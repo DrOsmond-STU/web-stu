@@ -1,0 +1,87 @@
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php8_module>
+   php_value error_log "/home/semestat/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+<IfModule lsapi_module>
+   php_value error_log "/home/semestat/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# ============================================================================
+#  Website Semesta Teknologi Utama (Next.js)
+#  Aplikasi berjalan sebagai proses Node.js di 127.0.0.1:3000.
+#
+#  Sejak Desember 2026 hosting menolak proxy mod_rewrite [P] (semua permintaan
+#  dijawab 403). Karena itu seluruh permintaan kini diteruskan lewat gerbang
+#  PHP stu-gateway.php, yang meneruskan ke Node dan mengalirkan responsnya.
+# ============================================================================
+
+DirectoryIndex disabled
+Options -Indexes -MultiViews
+
+# Gerbang harus menerima badan permintaan mentah (termasuk unggahan multipart
+# CMS) agar bisa diteruskan utuh ke Node, jadi PHP tidak boleh membongkarnya.
+<IfModule php8_module>
+   php_flag enable_post_data_reading Off
+</IfModule>
+<IfModule lsapi_module>
+   php_flag enable_post_data_reading Off
+</IfModule>
+
+# ----------------------------------------------------------------------------
+#  Matikan mod_pagespeed untuk situs ini.
+#  PageSpeed menulis ulang HTML dan memangkas header `Vary` serta `Cache-Control`.
+#  Next.js membutuhkan header itu utuh agar respons HTML dan respons navigasi
+#  (RSC) tidak tertukar di cache peramban.
+# ----------------------------------------------------------------------------
+<IfModule pagespeed_module>
+  ModPagespeed off
+</IfModule>
+
+<FilesMatch "^(php\.ini|\.user\.ini)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Biarkan verifikasi SSL (AutoSSL / Let's Encrypt) dilayani langsung oleh Apache.
+  RewriteRule ^\.well-known/ - [L]
+
+  # Semua permintaan lain -> gerbang PHP -> Node.js (127.0.0.1:3000).
+  RewriteRule ^stu-gateway\.php$ - [END]
+  RewriteRule ^ stu-gateway.php [END,QSA]
+</IfModule>
+
+# ----------------------------------------------------------------------------
+#  Pemulihan header yang dibutuhkan Next.js App Router.
+#  Satu URL dapat menghasilkan HTML biasa atau muatan RSC (navigasi lewat klik
+#  tautan); pembedanya header permintaan `RSC`, sehingga respons wajib membawa
+#  `Vary` yang menyebutkannya agar cache peramban tidak menukar keduanya.
+# ----------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  # Aset ber-nama-hash: aman disimpan lama.
+  Header always set Cache-Control "public, max-age=31536000, immutable" \
+    "expr=%{REQUEST_URI} =~ m#^/(_next/static|fonts)/#"
+
+  # Gambar & unggahan: cache sedang, tetap bisa diperbarui.
+  Header always set Cache-Control "public, max-age=86400" \
+    "expr=%{REQUEST_URI} =~ m#^/(images|uploads)/#"
+
+  # Halaman dan muatan RSC: jangan pernah disimpan cache mana pun.
+  Header always set Cache-Control "private, no-cache, no-store, max-age=0, must-revalidate" \
+    "expr=! (%{REQUEST_URI} =~ m#^/(_next/static|fonts|images|uploads)/#)"
+  Header always set Pragma "no-cache" \
+    "expr=! (%{REQUEST_URI} =~ m#^/(_next/static|fonts|images|uploads)/#)"
+  Header always set Surrogate-Control "no-store" \
+    "expr=! (%{REQUEST_URI} =~ m#^/(_next/static|fonts|images|uploads)/#)"
+
+  # Kembalikan penanda varian agar HTML dan RSC tidak pernah tertukar.
+  Header always set Vary "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding" \
+    "expr=! (%{REQUEST_URI} =~ m#^/(_next/static|fonts|images|uploads)/#)"
+</IfModule>
