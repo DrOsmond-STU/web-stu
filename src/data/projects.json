@@ -398,5 +398,651 @@
     "featured": true,
     "source": "github",
     "is_private": true
+  },
+  {
+    "slug": "bpr-risk-manajemen-risiko-bpr",
+    "title": "BPR RISK — Aplikasi Manajemen Risiko BPR & BPR Syariah",
+    "summary": "Aplikasi manajemen risiko untuk BPR dan BPR Syariah sesuai POJK 13/POJK.03/2015 dan POJK 23/POJK.03/2018, untuk kantor pusat, cabang, hingga laporan konsolidasi.",
+    "description": "BPR RISK membantu Bank Perekonomian Rakyat dan BPR Syariah menjalankan manajemen risiko sesuai ketentuan OJK dan proses ISO 31000:2018 dalam satu platform berbasis web.\n\nAplikasi mengikuti empat pilar penerapan manajemen risiko POJK: pengawasan aktif Direksi dan Dewan Komisaris; kebijakan, prosedur dan limit; proses serta sistem informasi manajemen risiko; dan pengendalian intern. Data dapat dilihat per kantor (pusat, cabang, kantor kas) maupun sebagai laporan konsolidasi grup.",
+    "features": [
+      "Profil risiko semesteran: risiko inheren × KPMR dengan 5 peringkat komposit",
+      "6 jenis risiko POJK untuk BPR, ditambah 2 jenis khusus BPRS",
+      "Risk register, matriks dan evaluasi risiko, mitigasi, kontrol, dan insiden",
+      "KRI NPL, LDR, dan cash ratio",
+      "Kajian produk dan aktivitas baru dengan persetujuan berjenjang",
+      "Multi kantor dengan laporan konsolidasi, lebih dari 30 modul terintegrasi"
+    ],
+    "tech": [
+      "Laravel",
+      "PHP 8.3"
+    ],
+    "cover_image": "/images/apps/bprrisk-landing.jpg",
+    "gallery": [
+      "/images/apps/bprrisk-landing.jpg",
+      "/images/apps/bprrisk-fitur.jpg",
+      "/images/apps/bprrisk-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Manajemen Risiko",
+    "year": 2026,
+    "demo_url": "https://manajemenrisikobpr.semestateknologiutama.com",
+    "sort_order": 12,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "manrisk-erm-iso-31000-bumn",
+    "title": "ManRisk ERM — Manajemen Risiko ISO 31000 & PER-2 BUMN",
+    "summary": "Enterprise Risk Management sesuai ISO 31000:2018 dan Permen BUMN PER-2/MBU/03/2023: risk register, KRI, risk limit, Risk Maturity Index, kajian KKS, dan laporan triwulanan.",
+    "description": "ManRisk ERM adalah platform manajemen risiko terintegrasi untuk BUMN, anak perusahaan, dan korporasi. Selain mengikuti proses ISO 31000:2018, aplikasi ini menerapkan ketentuan Peraturan Menteri BUMN PER-2/MBU/03/2023 tentang tata kelola dan kegiatan korporasi signifikan BUMN.\n\nStruktur tiga lini dan organ pengelola risiko (Direksi, Dewan Komisaris/Dewan Pengawas, Komite Audit, Komite Pemantau Risiko) dimodelkan langsung dalam aplikasi, termasuk taksonomi risiko bertingkat dari BUMN induk sampai anak perusahaan.",
+    "features": [
+      "Taksonomi risiko T1–T3 dan risk limit",
+      "Level risiko 5 tingkat dengan kuadran sistemik, signifikan, atau netral",
+      "Risk register, matriks, evaluasi, mitigasi, kontrol, KRI, dan insiden",
+      "Risk Maturity Index (RMI) dan kajian Kegiatan Korporasi Signifikan (KKS)",
+      "Review berkala dan persetujuan berjenjang",
+      "Laporan triwulanan BUMN; 8 peran pengguna termasuk Dewan Komisaris/Komite"
+    ],
+    "tech": [
+      "Laravel",
+      "PHP 8.3"
+    ],
+    "cover_image": "/images/apps/manrisk-landing.jpg",
+    "gallery": [
+      "/images/apps/manrisk-landing.jpg",
+      "/images/apps/manrisk-fitur.jpg",
+      "/images/apps/manrisk-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Manajemen Risiko",
+    "year": 2026,
+    "demo_url": "https://manajemenrisiko.semestateknologiutama.com",
+    "sort_order": 13,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "erp-accounting-multi-cabang",
+    "title": "ERP Accounting Multi-Cabang Berbasis Web",
+    "summary": "ERP untuk perusahaan dengan kantor pusat dan cabang: setiap transaksi penjualan, pembelian, stok, kasir, produksi, dan gaji langsung menjadi jurnal di buku besar cabangnya.",
+    "description": "ERP Enterprise menyatukan seluruh operasional bisnis dalam satu buku besar. Penjualan, pembelian, persediaan, kasir, produksi, proyek, penggajian, dan aset tetap saling terhubung, sehingga laporan keuangan per cabang maupun konsolidasi selalu mutakhir tanpa input ulang.\n\nKeamanan dirancang untuk lingkungan keuangan: sesi berakhir otomatis setelah 30 menit tidak aktif, akun terkunci setelah 5 kali gagal masuk, dan peran keuangan wajib MFA di lingkungan produksi.",
+    "features": [
+      "Jurnal umum, bagan akun bertingkat, kas & bank, rekonsiliasi, dan setoran pajak",
+      "Laporan per cabang dan konsolidasi dengan eliminasi RK antar kantor",
+      "Penjualan (penawaran hingga faktur), pembelian PR–RFQ–PO, piutang & hutang, kasir POS",
+      "Persediaan & produksi: kartu stok, opname, transfer gudang, BOM, perintah kerja",
+      "CRM, SDM & penggajian, serta aset tetap",
+      "Kontrol maker–checker, jejak audit, dan Asisten AI"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/erp-landing.jpg",
+    "gallery": [
+      "/images/apps/erp-landing.jpg",
+      "/images/apps/erp-fitur.jpg",
+      "/images/apps/erp-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://aplikasierpaccounting.semestateknologiutama.com",
+    "sort_order": 14,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "portallsp-sertifikasi-bnsp",
+    "title": "PortalLSP — Portal Sertifikasi Kompetensi BNSP",
+    "summary": "Satu portal untuk LSP berlisensi BNSP: peserta mencari dan membandingkan skema, memilih jadwal dan TUK, mengunggah berkas, membayar online, lalu memantau asesmen sampai sertifikat terbit.",
+    "description": "PortalLSP mempertemukan calon peserta sertifikasi dengan berbagai Lembaga Sertifikasi Profesi (LSP) berlisensi BNSP. Peserta cukup mendaftar sekali, lalu dapat mendaftar ke skema dari LSP mana pun yang tergabung.\n\nAlur permohonan dipantau dari pra-asesmen, pendaftaran, berkas, pembayaran, pra-uji, pleno, hingga sertifikat terbit. LSP mendapatkan ruang kelola sendiri untuk skema, jadwal uji, dan pelatihan.",
+    "features": [
+      "Pencarian skema per bidang: teknologi informasi, pariwisata, konstruksi, bisnis",
+      "Daftar LSP, jadwal uji, dan biaya uji per skema",
+      "Unggah berkas sekali dan pembayaran online",
+      "Pelacakan status permohonan dari pra-asesmen sampai sertifikat",
+      "Verifikasi keaslian sertifikat secara publik",
+      "Katalog pelatihan dan blog artikel"
+    ],
+    "tech": [
+      "PHP 8.3"
+    ],
+    "cover_image": "/images/apps/portallsp-beranda.jpg",
+    "gallery": [
+      "/images/apps/portallsp-beranda.jpg",
+      "/images/apps/portallsp-skema.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Pendidikan & Sertifikasi",
+    "year": 2026,
+    "demo_url": "https://lsp.semestateknologiutama.com",
+    "sort_order": 15,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "stu-lms-pelatihan-sertifikasi",
+    "title": "STU LMS — Pelatihan & Sertifikasi Online",
+    "summary": "Learning Management System untuk program pelatihan bersertifikat internasional dan BNSP: belajar fleksibel, ujian yang adil, dan sertifikat digital yang dapat diverifikasi publik.",
+    "description": "STU LMS menyediakan pelatihan daring dengan modul, video, materi PDF, dan kuis yang progresnya tersimpan otomatis. Ujian dijaga waktunya oleh server, soal diacak per peserta, dan penilaian berjalan otomatis.\n\nSetiap peserta yang lulus menerima sertifikat PDF bertanda tangan digital dengan QR dan kode verifikasi yang dapat diperiksa siapa saja.",
+    "features": [
+      "Katalog pelatihan Internasional dan BNSP dengan filter kategori",
+      "Modul, video, materi PDF, dan kuis dengan progres tersimpan",
+      "Ujian dengan waktu dijaga server dan soal diacak per peserta",
+      "Sertifikat digital bertanda tangan dengan QR dan verifikasi publik",
+      "Pendaftaran peserta dan pembayaran program",
+      "Mode terang dan gelap"
+    ],
+    "tech": [
+      "Laravel",
+      "PHP 8.3"
+    ],
+    "cover_image": "/images/apps/stulms-beranda.jpg",
+    "gallery": [
+      "/images/apps/stulms-beranda.jpg",
+      "/images/apps/stulms-pelatihan.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Pendidikan & Sertifikasi",
+    "year": 2026,
+    "demo_url": "https://lms.semestateknologiutama.com",
+    "sort_order": 16,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "tacms-examcbt-lsp",
+    "title": "TACMS ExamCBT — Ujian Sertifikasi LSP",
+    "summary": "Purwarupa sistem ujian berbasis komputer untuk LSP: menu mengikuti peran pengguna, aktivasi voucher dan masuk dengan OTP untuk peserta, serta verifikasi sertifikat.",
+    "description": "TACMS dirancang untuk LSP yang menyelenggarakan uji kompetensi berbasis komputer. Peserta ujian masuk dengan aktivasi voucher atau OTP, sementara asesor dan admin masuk dengan akun yang menampilkan menu sesuai perannya.\n\nKeamanan akses ketat: akun dikunci sementara 15 menit setelah 5 kali gagal masuk dan semua upaya masuk tercatat di audit log.",
+    "features": [
+      "Menu dinamis sesuai peran pengguna",
+      "Aktivasi voucher ujian dan login OTP untuk peserta",
+      "Verifikasi sertifikat publik",
+      "Penguncian akun otomatis dan audit log upaya masuk",
+      "Antarmuka dwibahasa (Indonesia/Inggris)"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/tacms-masuk.jpg",
+    "gallery": [
+      "/images/apps/tacms-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Pendidikan & Sertifikasi",
+    "year": 2026,
+    "demo_url": "https://examcbt.semestateknologiutama.com",
+    "sort_order": 17,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "cbt-sekolah",
+    "title": "CBT Sekolah — Aplikasi Ujian Berbasis Komputer",
+    "summary": "Purwarupa aplikasi ujian sekolah: tes SPMB, ulangan harian, STS, dan SAS, data kelas dan mata pelajaran, CBT Exam Browser mode terkunci, hingga rapor capaian kompetensi.",
+    "description": "CBT Sekolah melayani seluruh kebutuhan ujian sekolah dalam satu aplikasi, dari seleksi calon siswa (SPMB) sampai rapor capaian kompetensi. Purwarupa ini terdiri dari 16 layar untuk 4 peran pengguna: siswa/calon siswa, guru, kepala sekolah, dan admin.\n\nPengawas dapat memantau status peserta, token, dan pelanggaran secara langsung, sementara siswa mengerjakan ujian melalui CBT Exam Browser dalam mode terkunci.",
+    "features": [
+      "4 jenis ujian: tes SPMB, ulangan harian, STS, dan SAS",
+      "Monitoring pengawas: status peserta, token, dan penalti pelanggaran",
+      "Data calon siswa SPMB per jalur, verifikasi berkas, dan hasil tes",
+      "Data kelas, wali kelas, dan mata pelajaran",
+      "CBT Exam Browser mode terkunci dan kartu QR peserta",
+      "Laporan capaian evaluasi dan rapor kompetensi"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/cbtsekolah-beranda.jpg",
+    "gallery": [
+      "/images/apps/cbtsekolah-beranda.jpg",
+      "/images/apps/cbtsekolah-layar.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Pendidikan & Sertifikasi",
+    "year": 2026,
+    "demo_url": "https://cbtsekolah.semestateknologiutama.com",
+    "sort_order": 18,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "simaset-bmn-manajemen-aset",
+    "title": "SIMASET BMN — Manajemen Siklus Hidup Aset & BMN",
+    "summary": "Integrated Asset & BMN Lifecycle Management System berbasis ISO 55000/55001 dengan 27 modul: register, sensus, custodian, maintenance, risiko, aset siber, sanitisasi media, hingga disposal.",
+    "description": "SIMASET BMN mengelola seluruh siklus hidup aset dan Barang Milik Negara dalam satu platform. Rancangannya mengikuti prinsip ISO 55000/55001, mendukung rekonsiliasi dengan SAKTI/SIMAN, dan menerapkan NIST SP 800-88 Rev.2 untuk sanitisasi media penyimpanan.\n\nPurwarupa UI/UX ini disusun untuk Lembaga Pusat Kajian Manajemen Indonesia (LPKMI) dengan 10 peran pengguna; seluruh data di dalamnya adalah simulasi.",
+    "features": [
+      "Dashboard eksekutif: nilai aset, kondisi, health index, dan rekomendasi lifecycle",
+      "Master data, BMN register, dan QR/barcode & asset tag",
+      "Sensus & inventarisasi, mutasi, dan custodian management",
+      "Maintenance & work order, inspeksi & kondisi, risiko & kritikalitas",
+      "Aset siber dan sanitisasi media sesuai NIST SP 800-88",
+      "Rekonsiliasi SAKTI/SIMAN dan disposal; 27 modul, 10 peran"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/simaset-dashboard.jpg",
+    "gallery": [
+      "/images/apps/simaset-dashboard.jpg",
+      "/images/apps/simaset-masuk.jpg"
+    ],
+    "client": "Lembaga Pusat Kajian Manajemen Indonesia (LPKMI)",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://simaset.semestateknologiutama.com",
+    "sort_order": 19,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "flms-facility-laboratory-meeting",
+    "title": "FLMS — Facility, Laboratory & Meeting Management System",
+    "summary": "Satu platform untuk fasilitas, laboratorium, ruang rapat, dan auditorium: booking, reservasi alat, penyewaan, maintenance, kalibrasi, billing, dan laporan, lengkap dengan AI Assistant.",
+    "description": "FLMS memusatkan pengelolaan seluruh fasilitas organisasi. Kalender terpadu mencakup ruangan, laboratorium, alat, dan auditorium dengan deteksi benturan jadwal otomatis, disertai workflow persetujuan dan audit trail penuh.\n\nAI Assistant membantu mencari ruangan, mendeteksi konflik jadwal, menganalisis utilisasi, hingga menyusun Minutes of Meeting dan laporan. Aplikasi terdiri dari 25 modul dengan 12 peran dan hak akses.",
+    "features": [
+      "Booking dan reservasi terpadu dengan deteksi benturan jadwal",
+      "Status alat laboratorium, jadwal kalibrasi, sertifikat, dan pemblokiran alat jatuh tempo",
+      "Dashboard operasional: utilisasi, alert, dan agenda harian",
+      "Penyewaan fasilitas, maintenance, dan billing",
+      "AI Assistant untuk pencarian ruangan, analisis utilisasi, dan notulen rapat",
+      "25 modul, 12 peran, audit trail penuh"
+    ],
+    "tech": [
+      "Laravel"
+    ],
+    "cover_image": "/images/apps/flms-dashboard.jpg",
+    "gallery": [
+      "/images/apps/flms-dashboard.jpg",
+      "/images/apps/flms-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://lab.semestateknologiutama.com",
+    "sort_order": 20,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "simtamu-manajemen-tamu-agenda",
+    "title": "SIMTAMU — Manajemen Kunjungan & Agenda",
+    "summary": "Sistem informasi manajemen tamu: tamu mengajukan kunjungan secara online, mengusulkan waktu, dan mengunggah surat resmi; petugas meninjau dan mengonfirmasi.",
+    "description": "SIMTAMU memindahkan pendaftaran kunjungan ke layanan mandiri. Tamu mendaftarkan rencana kunjungan, mengusulkan waktu, mengunggah surat kunjungan resmi, lalu memantau status pengajuannya tanpa perlu datang langsung.\n\nKalender agenda menampilkan kepadatan kunjungan per unit kerja agar tamu dapat memilih waktu yang lebih lengang. Demi privasi, agenda publik tidak menampilkan nama tamu maupun pejabat yang terlibat.",
+    "features": [
+      "Portal tamu untuk pengajuan kunjungan online dan unggah surat resmi",
+      "Cek status pengajuan kunjungan",
+      "Kalender agenda kepadatan kunjungan per unit kerja",
+      "Peninjauan dan konfirmasi oleh petugas",
+      "Agenda publik yang menjaga privasi tamu dan pejabat"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/simtamu-portal.jpg",
+    "gallery": [
+      "/images/apps/simtamu-portal.jpg",
+      "/images/apps/simtamu-agenda.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://simtamu.semestateknologiutama.com",
+    "sort_order": 21,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "sistra-sistem-informasi-aksi-strategis",
+    "title": "SISTRA — Sistem Informasi dan Aksi Strategis",
+    "summary": "Ruang kerja produksi dan distribusi narasi dengan akses per peran (pimpinan, redaktur, produser, analis, operator kanal, admin, auditor) dan jejak audit seluruh aktivitas.",
+    "description": "SISTRA mendukung tim komunikasi strategis dalam memproduksi, meninjau, dan mendistribusikan narasi ke berbagai kanal. Setiap peran mendapat ruang kerja sesuai tanggung jawabnya, dari pimpinan dan redaktur sampai operator kanal.\n\nSeluruh aktivitas tercatat di jejak audit. Data contoh pada purwarupa bersifat sintetis.",
+    "features": [
+      "Ruang kerja produksi dan distribusi narasi",
+      "7 peran: pimpinan, redaktur, produser, analis, operator kanal, admin, auditor",
+      "Alur peninjauan dan persetujuan konten",
+      "Jejak audit seluruh aktivitas pengguna"
+    ],
+    "tech": [
+      "Tailwind CSS"
+    ],
+    "cover_image": "/images/apps/sistra-masuk.jpg",
+    "gallery": [
+      "/images/apps/sistra-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://sistra.semestateknologiutama.com",
+    "sort_order": 22,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "peta-lsp-terlisensi-bnsp",
+    "title": "Peta LSP Terlisensi BNSP",
+    "summary": "Dashboard internal untuk memantau sebaran lokasi dan masa berlaku lisensi Lembaga Sertifikasi Profesi P1, P2, dan P3 di seluruh Indonesia.",
+    "description": "Peta LSP Terlisensi BNSP memetakan Lembaga Sertifikasi Profesi (LSP P1, P2, P3) di seluruh Indonesia. Data dikumpulkan dan diperbarui secara terjadwal, lalu ditampilkan dalam peta dan tabel sehingga tim dapat melihat sebaran LSP serta lisensi yang mendekati masa berakhir.\n\nAkses dibatasi untuk akun yang diberikan administrator.",
+    "features": [
+      "Peta sebaran LSP P1, P2, dan P3",
+      "Pemantauan masa berlaku lisensi",
+      "Pembaruan data terjadwal",
+      "Akses terbatas dengan akun dari administrator"
+    ],
+    "tech": [
+      "PHP"
+    ],
+    "cover_image": "/images/apps/petalsp-masuk.jpg",
+    "gallery": [
+      "/images/apps/petalsp-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Analitik Data",
+    "year": 2026,
+    "demo_url": "https://bnspmap.semestateknologiutama.com",
+    "sort_order": 23,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "racik-pos-resto",
+    "title": "Racik POS Resto — Point of Sale Restoran & F&B",
+    "summary": "POS untuk restoran dan F&B: kasir, meja, dapur, resep, pembelian, persediaan, dan laporan keuangan dalam satu data, dari pembelian bahan sampai laba rugi.",
+    "description": "Racik POS menghubungkan kasir, dapur, gudang, dan pemilik dalam data yang sama, dengan akses sesuai peran masing-masing. Setiap porsi yang terjual langsung memotong stok bahan sesuai resep standar, sehingga HPP dan laba rugi selalu akurat.\n\nKasir dapat masuk dengan email atau PIN kasir agar pergantian shift lebih cepat.",
+    "features": [
+      "Kasir dengan login email atau PIN",
+      "Manajemen meja dan pesanan dapur",
+      "Resep standar yang otomatis memotong stok bahan",
+      "Pembelian dan persediaan bahan baku",
+      "Laporan keuangan sampai laba rugi",
+      "Multi-cabang dan hak akses per peran"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/racikpos-masuk.jpg",
+    "gallery": [
+      "/images/apps/racikpos-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Point of Sale",
+    "year": 2026,
+    "demo_url": "https://posfnb.semestateknologiutama.com",
+    "sort_order": 24,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "farmakasir-pos-apotek",
+    "title": "FarmaKasir — POS & Manajemen Apotek Multi-Cabang",
+    "summary": "Aplikasi POS dan manajemen apotek multi-cabang: kasir, resep dokter, obat racikan, stok dan kedaluwarsa, mutasi antar cabang, pembelian ke PBF, hingga akuntansi.",
+    "description": "FarmaKasir dirancang untuk jaringan apotek dengan banyak cabang. Pemilik dapat melihat setiap cabang atau konsolidasi semua cabang dari satu dashboard, lengkap dengan penjualan harian, resep yang dilayani, dan laba kotor.\n\nStok dipantau sampai level batch, termasuk obat yang mendekati kedaluwarsa dan stok di bawah minimum, sementara pembelian dicatat dari surat pesanan sampai hutang supplier.",
+    "features": [
+      "Kasir (POS), resep dokter, obat racikan, retur, serta shift & kas",
+      "Master obat, stok, stok kedaluwarsa, stok opname, dan kartu stok",
+      "Mutasi stok antar cabang",
+      "Surat pesanan, penerimaan barang, retur pembelian, dan hutang supplier/PBF",
+      "Data pasien, member, dan dokter",
+      "Chart of account, jurnal umum, dan laporan konsolidasi cabang"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/farmakasir-dashboard.jpg",
+    "gallery": [
+      "/images/apps/farmakasir-dashboard.jpg",
+      "/images/apps/farmakasir-modul.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Point of Sale",
+    "year": 2026,
+    "demo_url": "https://posapotek.semestateknologiutama.com",
+    "sort_order": 25,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "garasios-manajemen-bengkel",
+    "title": "GarasiOS — Sistem Manajemen Bengkel",
+    "summary": "Purwarupa sistem manajemen bengkel: SPK dan perbaikan, spooring & balancing, kasir/POS, stok dan penjualan sparepart, pembelian, hingga laporan pendapatan.",
+    "description": "GarasiOS mengelola operasional bengkel dari kendaraan masuk sampai pembayaran. Surat Perintah Kerja (SPK) mencatat pekerjaan mekanik, pemakaian sparepart langsung mengurangi stok, dan kasir menyelesaikan transaksi dalam satu layar.\n\nSetiap peran mendapat tampilan sendiri: pemilik, admin/kasir, mekanik, dan kepala gudang. Dashboard pemilik menampilkan pendapatan harian dan bulanan, estimasi laba, SPK aktif, serta kategori jasa terlaris.",
+    "features": [
+      "SPK/perbaikan serta layanan spooring & balancing",
+      "Kasir/POS untuk jasa dan sparepart",
+      "Stok, pemakaian, dan penjualan sparepart",
+      "Pembelian dan data supplier",
+      "Laporan pendapatan dan dashboard pemilik",
+      "Peran: pemilik, admin/kasir, mekanik, kepala gudang; dwibahasa"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/garasios-dashboard.jpg",
+    "gallery": [
+      "/images/apps/garasios-dashboard.jpg",
+      "/images/apps/garasios-masuk.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Point of Sale",
+    "year": 2026,
+    "demo_url": "https://bengkel.semestateknologiutama.com",
+    "sort_order": 26,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "sipadel-booking-lapangan-padel",
+    "title": "SiPadel — Booking Lapangan Padel Online",
+    "summary": "Sistem informasi padel: cek jadwal lapangan real-time di setiap cabang, booking dalam hitungan menit, sewa raket dan sepatu, pesan pelatih pendamping, hingga restoran.",
+    "description": "SiPadel memudahkan pemain padel memesan lapangan kapan saja. Jadwal setiap lapangan di setiap cabang tampil secara real-time, sehingga pemain langsung tahu slot yang kosong dan dapat memesan tanpa menelepon.\n\nDalam satu pesanan, pemain juga dapat menyewa raket dan sepatu, memesan pelatih pendamping, dan memesan makanan dari restoran cabang.",
+    "features": [
+      "Info cabang dan fasilitas (3 cabang, 12 lapangan)",
+      "Jadwal lapangan real-time",
+      "Booking lapangan online dan cek pesanan",
+      "Sewa peralatan: raket, sepatu, bola",
+      "Pemesanan pelatih pendamping",
+      "Menu restoran & kafe cabang"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/sipadel-beranda.jpg",
+    "gallery": [
+      "/images/apps/sipadel-beranda.jpg",
+      "/images/apps/sipadel-cabang.jpg"
+    ],
+    "client": "Produk internal Semesta Teknologi Utama",
+    "category": "Website & Portal",
+    "year": 2026,
+    "demo_url": "https://sipadel.semestateknologiutama.com",
+    "sort_order": 27,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "paletindo-dashboard-produksi",
+    "title": "Paletindo Produksi — Dashboard Produksi & Persediaan",
+    "summary": "Aplikasi produksi untuk pabrik palet plastik: pembelian bahan baku, stok raw material, pemakaian, proses produksi, HPP produk, stok barang jadi, assembling, dan kartu persediaan.",
+    "description": "Paletindo Produksi menelusuri alur persediaan dari pembelian bahan baku sampai barang jadi. Setiap order produksi (work order) mencatat pemakaian bahan, sehingga HPP per produk dapat dibandingkan dengan estimasinya.\n\nDashboard menampilkan nilai stok raw material dan finish good, order produksi aktif, HPP produk utama, serta daftar tindakan yang perlu ditindaklanjuti seperti stok menipis dan koreksi persediaan yang menunggu persetujuan.",
+    "features": [
+      "Biaya raw material dan data supplier",
+      "Stok dan pemakaian bahan baku",
+      "Proses produksi dan order produksi (work order)",
+      "Perhitungan HPP produk terhadap estimasi",
+      "Stok finish good, assembling, dan disassembling",
+      "Koreksi persediaan dan kartu persediaan"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/paletindo-dashboard.jpg",
+    "gallery": [
+      "/images/apps/paletindo-dashboard.jpg"
+    ],
+    "client": "CV. Paletindo Inti Makmur",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://paletindoprd.semestateknologiutama.com",
+    "sort_order": 28,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "kg-safeguard-qhse",
+    "title": "KG SafeGuard — Sistem Manajemen QHSE",
+    "summary": "Purwarupa aplikasi QHSE dengan 21 modul, dari pelaporan insiden sampai asisten QHSE, untuk lingkungan pabrik dan grup usaha.",
+    "description": "KG SafeGuard adalah purwarupa sistem manajemen Quality, Health, Safety & Environment untuk grup manufaktur. Aplikasi mencakup 21 modul, mulai dari pelaporan insiden dan near miss sampai asisten QHSE.\n\nPrinsipnya sederhana: setiap pekerja berhak menghentikan pekerjaan yang tidak aman, dan aplikasi memudahkan mereka melaporkannya. Antarmuka tersedia dalam Bahasa Indonesia dan Inggris.",
+    "features": [
+      "21 modul QHSE terintegrasi",
+      "Pelaporan insiden dan kondisi tidak aman",
+      "Asisten QHSE",
+      "Antarmuka dwibahasa (Indonesia/Inggris)"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/kg-safeguard-masuk.jpg",
+    "gallery": [
+      "/images/apps/kg-safeguard-masuk.jpg"
+    ],
+    "client": "Khong Guan Group (purwarupa)",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://khongguan.semestateknologiutama.com",
+    "sort_order": 29,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "esg-carbon-management-system",
+    "title": "ESG & Carbon Management System",
+    "summary": "Prototipe platform ESG dan jejak karbon untuk kontraktor konstruksi: inventarisasi GRK Scope 1, 2 & 3, manajemen energi alat berat, rantai pasok, K3, dan laporan keberlanjutan.",
+    "description": "Platform ini menghitung emisi Gas Rumah Kaca seluruh proyek konstruksi, plant, dan kantor, memantau kinerja lingkungan, keselamatan, dan tata kelola, lalu menyusun laporan keberlanjutan multi-kerangka.\n\nSetiap angka dapat ditelusuri sampai ke bukti sumbernya, misalnya nota pengisian bahan bakar, agar laporan lolos verifikasi pihak ketiga. Purwarupa menggunakan data demo fiktif.",
+    "features": [
+      "Inventarisasi GRK Scope 1, 2 & 3 sesuai ISO 14064-1 dan GHG Protocol",
+      "Konsumsi solar per jam operasi alat berat dan EnPI sesuai ISO 50001",
+      "Jejak karbon material konstruksi dan rantai pasok",
+      "Keselamatan konstruksi dan SMK3",
+      "Kepatuhan dan tata kelola",
+      "Pelaporan keberlanjutan multi-kerangka dengan jejak audit"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/esg-carbon-beranda.jpg",
+    "gallery": [
+      "/images/apps/esg-carbon-beranda.jpg"
+    ],
+    "client": "PT Waskita Karya (Persero) Tbk — data demo",
+    "category": "Aplikasi Enterprise",
+    "year": 2026,
+    "demo_url": "https://esqwaskita.semestateknologiutama.com",
+    "sort_order": 30,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "siperdin-perjalanan-dinas",
+    "title": "SIPERDIN — Sistem Informasi Perjalanan Dinas",
+    "summary": "Prototipe antarmuka perjalanan dinas: pengajuan perdin, persetujuan berjenjang, pagu & DIPA, standar biaya, uang muka, SPJ, dan arsip dokumen.",
+    "description": "SIPERDIN mengelola perjalanan dinas dari pengajuan sampai pertanggungjawaban. Antrean tugas setiap pengguna diurutkan berdasarkan tenggat, bukan tanggal masuk, sehingga SPJ dan persetujuan yang mendesak tidak terlewat.\n\nAplikasi melayani enam peran: pemohon, pimpinan, kepala bagian, verifikator anggaran, bendahara, dan admin anggaran. Data pada prototipe adalah data contoh untuk keperluan perancangan.",
+    "features": [
+      "Pengajuan perjalanan dinas dan kotak persetujuan",
+      "Pemantauan SLA persetujuan dan SPJ lewat tenggat",
+      "Pagu & DIPA serta standar biaya",
+      "Uang muka, kas, dan pembayaran",
+      "Arsip dokumen perjalanan dinas",
+      "6 peran pengguna dengan antrean tugas per tenggat"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/siperdin-beranda.jpg",
+    "gallery": [
+      "/images/apps/siperdin-beranda.jpg"
+    ],
+    "client": "BAZNAS RI (prototipe)",
+    "category": "Instansi Pemerintah",
+    "year": 2026,
+    "demo_url": "https://perdin.semestateknologiutama.com",
+    "sort_order": 31,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "portal-unit-percetakan-al-quran",
+    "title": "Portal Unit Percetakan Al-Qur'an (UPQ)",
+    "summary": "Portal Unit Percetakan Al-Qur'an Kementerian Agama RI: kunjungan literasi, permohonan mushaf, jadwal kegiatan, dokumentasi, dan informasi layanan produksi mushaf.",
+    "description": "Portal UPQ memperkenalkan layanan Unit Percetakan Al-Qur'an kepada masyarakat: pencetakan dan pentashihan mushaf sesuai standar Kementerian Agama, kunjungan literasi bagi pelajar dan masyarakat, serta jasa percetakan bagi pihak ketiga.\n\nBeranda menampilkan aktivitas hari ini (produksi berjalan, kunjungan terkonfirmasi, pengiriman mushaf) dan total mushaf tercetak sepanjang tahun. Tersedia juga login internal untuk petugas.",
+    "features": [
+      "Pendaftaran kunjungan literasi",
+      "Permohonan mushaf",
+      "Jadwal kegiatan dan dokumentasi",
+      "Ringkasan aktivitas produksi dan pengiriman mushaf",
+      "Informasi layanan publik dan internal",
+      "Login internal petugas"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/upq-beranda.jpg",
+    "gallery": [
+      "/images/apps/upq-beranda.jpg",
+      "/images/apps/upq-layanan.jpg"
+    ],
+    "client": "Kementerian Agama RI",
+    "category": "Instansi Pemerintah",
+    "year": 2026,
+    "demo_url": "https://upq.semestateknologiutama.com",
+    "sort_order": 32,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "website-institut-jujitsu-indonesia",
+    "title": "Website Institut Jujitsu Indonesia",
+    "summary": "Website organisasi pembinaan bela diri jujitsu nasional: profil, program, berita, dokumentasi, pendaftaran anggota, pencarian dojo, serta kurikulum dan sabuk.",
+    "description": "Website Institut Jujitsu Indonesia menjadi wajah daring organisasi pembinaan jujitsu, dari kelas pemula di dojo hingga pembinaan atlet tingkat nasional dan internasional.\n\nPengunjung dapat mendaftar sebagai anggota individu atau mendaftarkan dojo baru, mencari dojo terdekat, mempelajari jenjang kyu hingga dan, serta mengikuti berita dan dokumentasi kejuaraan.",
+    "features": [
+      "Profil organisasi dan program pembinaan",
+      "Pendaftaran anggota individu dan dojo baru",
+      "Pencarian dojo terdekat",
+      "Kurikulum dan jenjang sabuk",
+      "Berita dan dokumentasi kegiatan"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/jujitsu-beranda.jpg",
+    "gallery": [
+      "/images/apps/jujitsu-beranda.jpg",
+      "/images/apps/jujitsu-profil.jpg"
+    ],
+    "client": "Institut Jujitsu Indonesia",
+    "category": "Website & Portal",
+    "year": 2026,
+    "demo_url": "https://jujitsu.semestateknologiutama.com",
+    "sort_order": 33,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
+  },
+  {
+    "slug": "website-pt-kita-teknologi-indonesia",
+    "title": "Website PT Kita Teknologi Indonesia",
+    "summary": "Website perusahaan konsultan TI: layanan pendampingan ISO/SNI 27001, IT Masterplan, dokumen SPBE, pengembangan aplikasi, pelatihan IT, serta klien dan proyek.",
+    "description": "Website company profile untuk PT Kita Teknologi Indonesia (KITA), mitra konsultasi dan teknologi informasi bagi instansi pemerintah dan perusahaan.\n\nHalaman disusun untuk membangun kepercayaan: perjalanan perusahaan, nilai-nilai, layanan, sertifikasi, keahlian, serta klien dan proyek yang telah didampingi.",
+    "features": [
+      "Profil dan nilai-nilai perusahaan",
+      "Katalog layanan konsultasi dan pengembangan TI",
+      "Sertifikasi dan keahlian tim",
+      "Klien dan proyek",
+      "Halaman kontak dan tombol WhatsApp"
+    ],
+    "tech": [],
+    "cover_image": "/images/apps/kti-beranda.jpg",
+    "gallery": [
+      "/images/apps/kti-beranda.jpg",
+      "/images/apps/kti-layanan.jpg"
+    ],
+    "client": "PT Kita Teknologi Indonesia",
+    "category": "Website & Portal",
+    "year": 2026,
+    "demo_url": "https://kti.semestateknologiutama.com",
+    "sort_order": 34,
+    "featured": false,
+    "source": "manual",
+    "is_private": false
   }
 ]
