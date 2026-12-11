@@ -28,6 +28,19 @@ if ($uri === '' || $uri[0] !== '/') {
   exit;
 }
 
+// Peramban mengirim nama folder chunk Next.js seperti "(site)" dan "[slug]"
+// sebagai %28site%29 dan %5Bslug%5D. Server statis Next.js tidak menemukan
+// berkas bila tanda kurung ikut tersandi (404), dan cache hosting lalu
+// menyimpan 404 itu untuk semua pengunjung. Karena itu keempat tanda kurung
+// dikembalikan ke bentuk aslinya, hanya pada bagian path (bukan query).
+$qpos  = strpos($uri, '?');
+$path  = $qpos === false ? $uri : substr($uri, 0, $qpos);
+$query = $qpos === false ? '' : substr($uri, $qpos);
+$path  = preg_replace_callback('/%(28|29|5B|5D)/i', function ($m) {
+  return rawurldecode($m[0]);
+}, $path);
+$uri = $path . $query;
+
 $method = isset($_SERVER['REQUEST_METHOD']) ? strtoupper($_SERVER['REQUEST_METHOD']) : 'GET';
 $host   = isset($_SERVER['HTTP_HOST']) ? $_SERVER['HTTP_HOST'] : 'semestateknologiutama.com';
 
